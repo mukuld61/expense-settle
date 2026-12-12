@@ -108,3 +108,6 @@ client/src
 ## Assumptions / possible extensions
 - Single currency (INR). Each expense has one payer.
 - Extensions: multiple payers per expense, recurring expenses, receipts upload, email invites, exports.
+
+## Known notes
+`npm audit` reports advisories fixable only by major-version upgrades (Mongoose, Zod, React Router, Vite). They are not exploitable in this app's configuration and are left for a tested upgrade.
