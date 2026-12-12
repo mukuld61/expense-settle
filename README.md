@@ -26,7 +26,7 @@ split costs several ways, see live balances, and settle up with the fewest possi
 - Security: helmet, CORS allow-list, rate limiting, bcrypt, request validation (zod), NoSQL-injection sanitising, JSON size limit
 - Efficient queries: compound indexes, aggregation pipelines, bulk fetching on the dashboard (no N+1)
 - Redis caching of balances/summaries (optional, auto-disabled when `REDIS_URL` is unset), invalidated on every write
-- Docker + Docker Compose configuration (mongo, redis, server, client/nginx) — provided; local setup above is the verified path
+- Docker + Docker Compose configuration (mongo, redis, server, client/nginx) — provided but not yet tested; the local setup above is the verified path
 - Responsive UI
 - Gzip response compression
 
